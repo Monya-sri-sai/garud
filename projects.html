@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Garud | Projects</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Makes the video responsive */
+    .video-container {
+      position: relative;
+      width: 100%;
+      max-width: 700px;
+      margin: 20px auto;
+      padding-bottom: 56.25%; /* 16:9 ratio */
+      height: 0;
+    }
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 10px;
+    }
+  </style>
+
+</head>
+<body>
+
+<header>
+  <h1>Our Drones</h1>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section>
+  <div class="project-card">
+    <h3>Garud Prototype Drone</h3>
+    <p>Student-built drone focused on stability, lightweight design, and innovation.</p>
+
+    <!-- 🎥 Responsive Video Embed -->
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/C2LzJfTl9C4" 
+              title="Garud Drone Video"
+              allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Team Garud. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
